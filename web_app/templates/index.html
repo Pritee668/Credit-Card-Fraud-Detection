@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fraud Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Fraud Detection System 🔒</h1>
+        
+        <form method="post">
+            <label for="home_distance">Home Distance (km):</label>
+            <input type="number" id="home_distance" name="home_distance" step="any" required>
+
+            <label for="transaction_distance">Last Transaction Distance (km):</label>
+            <input type="number" id="transaction_distance" name="transaction_distance" step="any" required>
+
+            <label for="transaction_to_median">Transaction to Median Ratio:</label>
+            <input type="number" id="transaction_to_median" name="transaction_to_median" step="any" required>
+
+            <label for="repeated_retailer">Is it a Repeated Retailer?</label>
+            <select id="repeated_retailer" name="repeated_retailer" required>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <label for="chip_card_used">Chip Card Used?</label>
+            <select id="chip_card_used" name="chip_card_used" required>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <label for="pin_used">Pin Used?</label>
+            <select id="pin_used" name="pin_used" required>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <label for="online_transaction">Is it an Online Transaction?</label>
+            <select id="online_transaction" name="online_transaction" required>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </select>
+
+            <button type="submit">Predict Fraud</button>
+        </form>
+
+        {% if prediction %}
+        <div class="result">
+            <h2>Prediction Result:</h2>
+            <p><strong>Fraudulent Transaction Prediction:</strong> {{ prediction }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

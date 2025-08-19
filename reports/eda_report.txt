@@ -1,0 +1,30 @@
+================================================================================
+COMPREHENSIVE EDA REPORT - FRAUD TRANSACTION DATA
+================================================================================
+
+1. DATASET OVERVIEW
+----------------------------------------
+Total Records: 1,000,000
+Columns: Home_Distance_km, Last_Transaction_Distance_km, Transaction_To_Median_Ratio, Is_Repeated_Retailer, Chip_Card_Used, Pin_Used, Online_Transaction, Is_Fraudulent, High_Distance_From_Home, High_Ratio, Total_Used_Features, Multiple_Used_Features, Repeated_Retailer_Flag, Online_Order_Flag, Fraudulent_Transaction
+
+2. MISSING VALUE CHECKS
+----------------------------------------
+No missing values detected.
+
+3. NUMERIC STATISTICS
+----------------------------------------
+         Home_Distance_km  Last_Transaction_Distance_km  Transaction_To_Median_Ratio  Is_Repeated_Retailer  Chip_Card_Used   Pin_Used  Online_Transaction  Is_Fraudulent  High_Distance_From_Home  High_Ratio  Total_Used_Features  Multiple_Used_Features  Repeated_Retailer_Flag  Online_Order_Flag  Fraudulent_Transaction
+  count        1000000.00                    1000000.00                   1000000.00            1000000.00      1000000.00  1000000.0          1000000.00     1000000.00                1000000.0   1000000.0           1000000.00              1000000.00              1000000.00         1000000.00              1000000.00
+  mean              26.63                          5.04                         1.82                  0.88            0.35        0.1                0.65           0.09                      0.5         0.5                 1.10                    0.28                    0.88               0.65                    0.09
+  std               65.39                         25.84                         2.80                  0.32            0.48        0.3                0.48           0.28                      0.5         0.5                 0.74                    0.45                    0.32               0.48                    0.28
+  min                0.00                          0.00                         0.00                  0.00            0.00        0.0                0.00           0.00                      0.0         0.0                 0.00                    0.00                    0.00               0.00                    0.00
+  25%                3.88                          0.30                         0.48                  1.00            0.00        0.0                0.00           0.00                      0.0         0.0                 1.00                    0.00                    1.00               0.00                    0.00
+  50%                9.97                          1.00                         1.00                  1.00            0.00        0.0                1.00           0.00                      0.5         0.5                 1.00                    0.00                    1.00               1.00                    0.00
+  75%               25.74                          3.36                         2.10                  1.00            1.00        0.0                1.00           0.00                      1.0         1.0                 2.00                    1.00                    1.00               1.00                    0.00
+  max            10632.72                      11851.10                       267.80                  1.00            1.00        1.0                1.00           1.00                      1.0         1.0                 3.00                    1.00                    1.00               1.00                    1.00
+
+4. TRANSACTION METRICS
+----------------------------------------
+
+================================================================================
+EDA report generated successfully.
